@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    
+    <title>Oleksiy Savytskyy | Full-Stack Developer</title>
+    <meta name="description" content="Full-stack developer transitioning to DevOps. Building scalable systems and modern web applications.">
+    
+        <meta property="og:title" content="Oleksiy Savytskyy | Full-Stack Developer">
+    <meta property="og:description" content="Full-stack developer transitioning to DevOps. Building scalable systems and modern web applications.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://savytskyy.com/">
+    
+        <link rel="icon" type="image/png" href="favicon.png">
+    
+        <script src="https://cdn.tailwindcss.com"></script>
+    
+        <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af', // blue-800
+                        secondary: '#64748b', // slate-500
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-gray-900 font-sans antialiased">
+
+        <header class="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
+        <nav class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="#" class="text-xl font-bold text-gray-900 hover:text-primary transition">
+                    Oleksiy Savytskyy
+                </a>
+                <ul class="hidden md:flex space-x-8">
+                    <li><a href="#about" class="text-gray-600 hover:text-primary transition">About</a></li>
+                    <li><a href="#projects" class="text-gray-600 hover:text-primary transition">Projects</a></li>
+                    <li><a href="#contact" class="text-gray-600 hover:text-primary transition">Contact</a></li>
+                </ul>
+                                <button id="mobile-menu-btn" class="md:hidden text-gray-600 hover:text-primary">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+                        <ul id="mobile-menu" class="hidden md:hidden mt-4 space-y-2">
+                <li><a href="#about" class="block py-2 text-gray-600 hover:text-primary transition">About</a></li>
+                <li><a href="#projects" class="block py-2 text-gray-600 hover:text-primary transition">Projects</a></li>
+                <li><a href="#contact" class="block py-2 text-gray-600 hover:text-primary transition">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+        <section id="hero" class="pt-32 pb-20 px-6 min-h-screen flex items-center bg-gradient-to-b from-slate-50 to-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="max-w-3xl">
+                <h1 class="text-5xl md:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                    Full-Stack Developer<br>
+                    <span class="text-primary">Platform Engineer</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-8 leading-relaxed">
+                    Building complex, data-driven systems with deep understanding from processor architecture to distributed systems. I don't just write code—I understand how it becomes machine instructions.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="inline-block bg-primary text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-900 transition shadow-md hover:shadow-lg">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="inline-block bg-white text-primary border-2 border-primary px-8 py-3 rounded-lg font-semibold hover:bg-slate-50 transition">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section id="about" class="py-20 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl font-bold text-gray-900 mb-12">
+                About Me
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 mb-16">
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-4">What I Do</h3>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Full-stack developer at ModestTree Media Inc, building enterprise data platforms that modernize legacy systems. I architect distributed systems with offline-first sync, real-time collaboration, and multi-platform support—handling gigabytes of structured data across 20+ Docker containers.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        My superpower is systems thinking: I understand how code translates to machine instructions, how garbage collection works across languages (Python, C#, Java, JavaScript), and how to make architectural trade-offs between client, server, and infrastructure. This foundation—from processor architecture to distributed systems—lets me design scalable solutions, not just implement features.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-4">
+                        Currently pursuing a Masters in Computer Science at Concordia University while leading technical teams and organizing security community events.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-2xl font-semibold text-gray-900 mb-4">Tech Stack</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2">Daily Work</h4>
+                            <p class="text-gray-600">C# / .NET, ASP.NET, PostgreSQL, React, Docker (~20-30 containers), Linux</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2">Platform & DevOps</h4>
+                            <p class="text-gray-600">Docker, Linux, Jenkins, GitHub Actions, Proxmox, Remote Development</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2">Currently Learning</h4>
+                            <p class="text-gray-600">Terraform, Ansible, Infrastructure as Code, Production-Grade Observability</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-2">Systems Knowledge</h4>
+                            <p class="text-gray-600">Memory Management, GC Internals, Processor Architecture, Distributed Systems</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-50 rounded-lg p-8">
+                <h3 class="text-2xl font-semibold text-gray-900 mb-4">Education & Experience</h3>
+                <div class="space-y-4">
+                    <div>
+                        <h4 class="font-semibold text-gray-900">Concordia Innovation Lab — Software Engineer Team Lead</h4>
+                        <p class="text-gray-600">January 2025 - Present (Concurrent with ModestTree)</p>
+                        <p class="text-sm text-gray-500"><strong>Readality VR Reading App:</strong> Lead 5-person engineering team. Designed technical architecture, authored design documents, conducted PR reviews, mentored team on Meta SDK. Hands-on development: hand-tracking interactions, performance optimization, backend integration. Balance leadership with 10+ hours weekly coding.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900">ModestTree Media Inc — Full-Stack Developer</h4>
+                        <p class="text-gray-600">September 2021 - Present (4+ years)</p>
+                        <p class="text-sm text-gray-500">Enterprise data platform modernization. Distributed systems with offline-first sync, real-time collaboration, conflict resolution. Database optimization (10x improvements), Docker adoption (~20 containers), multi-platform architecture. Full-stack ownership: backend + frontend + infrastructure decisions.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900">Masters in Computer Science (In Progress)</h4>
+                        <p class="text-gray-600">Concordia University • Part-time</p>
+                        <p class="text-sm text-gray-500">Focus: Computer Science fundamentals—operating systems, computer architecture, distributed systems. Building broad, deep understanding rather than specializing.</p>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold text-gray-900">Bachelor's in Electrical Engineering</h4>
+                        <p class="text-gray-600">Polytechnic University, Odesa • 2014-2018</p>
+                        <p class="text-sm text-gray-500">Foundation in hardware, electronics, and low-level systems programming</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section id="projects" class="py-20 px-6 bg-slate-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                    Projects
+                </h2>
+                <p class="text-xl text-gray-600">
+                    A selection of my recent work and side projects
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                                <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center">
+                        <div class="text-white text-center p-6">
+                            <svg class="w-16 h-16 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"></path>
+                            </svg>
+                            <p class="font-semibold">Enterprise Platform</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Enterprise Data Platform</h3>
+                        <p class="text-gray-600 mb-4">
+                            Architected distributed system for legacy data modernization: offline-first with conflict resolution, real-time collaboration (chat, video calls), gigabyte-scale data sync across multiple platforms. Optimized critical database operations (10x improvement), designed scalable attachment system consolidating multiple endpoints. Full-stack ownership from backend to frontend to infrastructure.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">C# / .NET</span>
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">PostgreSQL</span>
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">React</span>
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">Docker</span>
+                            <span class="text-xs bg-blue-100 text-blue-800 px-2 py-1 rounded">Distributed Systems</span>
+                        </div>
+                        <p class="text-sm text-gray-500">ModestTree Media Inc • 2021-Present</p>
+                    </div>
+                </div>
+
+                                <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-red-600 to-red-800 flex items-center justify-center">
+                        <div class="text-white text-center p-6">
+                            <svg class="w-16 h-16 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                            </svg>
+                            <p class="font-semibold">Security Platform</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">CTF Hackathon Platform</h3>
+                        <p class="text-gray-600 mb-4">
+                            Complete rebuild of security competition platform (replacing iOS-only app). GraphQL API with JWT authentication, role-based access control (Admin/Organizer/Supervisor/Volunteer), real-time event management for 1000+ participants. Security-first architecture for security event.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded">GraphQL</span>
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded">JWT</span>
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded">Docker</span>
+                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded">RBAC</span>
+                        </div>
+                        <p class="text-sm text-gray-500">Volunteer • Launching February 2026</p>
+                    </div>
+                </div>
+
+                                <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-purple-600 to-purple-800 flex items-center justify-center">
+                        <div class="text-white text-center p-6">
+                            <svg class="w-16 h-16 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path>
+                            </svg>
+                            <p class="font-semibold">Team Lead • Architect</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Readality VR Reading Platform</h3>
+                        <p class="text-gray-600 mb-4">
+                            <strong>Team Lead & Technical Architect</strong> for VR reading application at Concordia Innovation Lab. Led 5-person engineering team: designed system architecture, authored technical specs, enforced coding standards, conducted PR reviews. Hands-on development: implemented hand-tracking page navigation, optimized text rendering for VR, integrated dynamic backend for real-time image loading. Mentored team on Meta SDK and best practices.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">Unity</span>
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">C#</span>
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">Meta SDK</span>
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">VR Hand Tracking</span>
+                            <span class="text-xs bg-purple-100 text-purple-800 px-2 py-1 rounded">Team Leadership</span>
+                        </div>
+                        <p class="text-sm text-gray-500 mb-2">Concordia Innovation Lab • 2025-Present</p>
+                        <a href="https://readality.com" target="_blank" rel="noopener noreferrer" class="text-purple-600 hover:text-purple-800 text-sm font-medium inline-flex items-center">
+                            View Project
+                            <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                                <div class="bg-white rounded-lg shadow-md hover:shadow-xl transition overflow-hidden">
+                    <div class="h-48 bg-gradient-to-br from-green-600 to-green-800 flex items-center justify-center">
+                        <div class="text-white text-center p-6">
+                            <svg class="w-16 h-16 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"></path>
+                            </svg>
+                            <p class="font-semibold">Infrastructure Lab</p>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Production-Grade Home Lab</h3>
+                        <p class="text-gray-600 mb-4">
+                            Self-hosted infrastructure treated as production environment: Proxmox virtualization, Docker services, VPN server, Nextcloud. Learning Terraform and Ansible through real implementation. Focus on observability, security hardening, backups, and automation—applying platform engineering principles to personal infrastructure.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">Proxmox</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">Terraform</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">Ansible</span>
+                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded">Linux</span>
+                        </div>
+                        <p class="text-sm text-gray-500">Personal Project • Ongoing</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-12 text-center">
+                <p class="text-gray-600 italic mb-4">
+                    "Most of my professional work is under NDA, but I can discuss technical architecture, challenges solved, and design decisions in interviews."
+                </p>
+                <p class="text-sm text-gray-500">
+                    GitHub: Very active (10+ commits/month), mostly private repos. Some CTF challenges and infrastructure configs will be public post-event.
+                </p>
+            </div>
+        </div>
+    </section>
+
+        <section id="contact" class="py-20 px-6 bg-white">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-6">
+                Let's Work Together
+            </h2>
+            <p class="text-xl text-gray-600 mb-8 italic">
+                "Code is like humor. When you have to explain it, it's bad."<br>
+                <span class="text-sm">– Cory House</span>
+            </p>
+            
+            <div class="bg-slate-50 rounded-lg p-8 mb-8">
+                <p class="text-lg text-gray-600 mb-6">
+                    Open to Platform Engineer or Full-Stack roles with infrastructure focus
+                </p>
+                <a href="mailto:oleksiy.savytskyy@gmail.com" class="inline-block text-2xl font-semibold text-primary hover:text-blue-900 transition mb-6">
+                    oleksiy.savytskyy@gmail.com
+                </a>
+                
+                                <div class="flex justify-center gap-6 mt-6">
+                    <a href="https://github.com/savytskyy" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-primary transition" aria-label="GitHub">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/oleksiy-savytskyy" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-primary transition" aria-label="LinkedIn">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <footer class="bg-slate-900 text-white py-8 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-slate-400 mb-4 md:mb-0">
+                    © 2025 Oleksiy Savytskyy
+                </p>
+                <a href="mailto:oleksiy.savytskyy@gmail.com" class="text-slate-400 hover:text-white transition">
+                    oleksiy.savytskyy@gmail.com
+                </a>
+            </div>
+        </div>
+    </footer>
+
+        <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+</body>
+</html>
